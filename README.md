@@ -2,8 +2,6 @@
 
 A sophisticated multi-agent system for intelligent data processing and analysis using LangGraph. This project demonstrates a complete implementation of an agentic architecture with specialized sub-agents for SQL operations and ETL workflows.
 
-## YouTube Tutorial
-https://youtu.be/7yOmi4IX-Rs?si=_NGAHOomEPocRoqt
 
 ## 📋 Table of Contents
 
@@ -567,17 +565,7 @@ Contributions are welcome! Please ensure:
 
 ---
 
-## 📄 License
 
-This project is part of an AI engineering demonstration.
-
----
-
-## 👨‍💻 Author & Support
-
-For questions, issues, or suggestions, please refer to the project documentation or reach out to the development team.
-
----
 
 ## 🎓 Learning Resources
 
@@ -586,7 +574,6 @@ For questions, issues, or suggestions, please refer to the project documentation
 - [Claude API Reference](https://docs.anthropic.com/)
 - [PostgreSQL Documentation](https://www.postgresql.org/docs/)
 
----
 
-**Last Updated:** August 2026
-**Version:** 0.1.0
+
+
